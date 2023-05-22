@@ -23,3 +23,6 @@
 * Discord Calls for Sprint Reviews and Refinement
 * WhatsApp for short information sharing
 * GitHub for Project management
+
+## Our Roles
+* Product Owner: @nahlam4
