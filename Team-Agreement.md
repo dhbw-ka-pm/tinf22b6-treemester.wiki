@@ -25,10 +25,10 @@
 * GitHub for Project management
 
 ## Our Roles
-* Product Owner: @Nahlam4 (Josha)
-* Scrum-Master: @deniskp (Dennis)
+* Product Owner: [@Nahlam4 (Josha)](https://github.com/Nahlam4)
+* Scrum-Master: [@denniskp (Dennis)](https://github.com/denniskp)
 * Devs:
-    * @fehlend0 (Viktoriia)
-    * @FurKay00 (Furkan)
-    * @ins305 (Ines)
-    * @coernelsp (Cornelius)
+    * [@fehlend0 (Viktoriia)](https://github.com/fehlend0)
+    * [@FurKay00 (Furkan)](https://github.com/FurKay00)
+    * [@ins305 (Ines)](https://github.com/ins305)
+    * [@coernelsp (Cornelius)](https://github.com/coernelsp)
