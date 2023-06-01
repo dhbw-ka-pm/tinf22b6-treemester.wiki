@@ -2,3 +2,8 @@
 ### Mindmaps
 * "jsMind" JavaScript
 * "MindMup" JavaScript 
+* "D3.js" JavaScript
+* "maxGraph/mxGraph" JavaScript
+
+### GUI
+* React
