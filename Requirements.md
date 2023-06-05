@@ -11,6 +11,7 @@ Begriffen modelliert und graphisch dargestellt werden müssen.
 Zu verwendende Techniken:
 * XML (zur Modellierung der Datenstruktur)
 * XSLT (zur Transformation der Daten in das Ausgabeformat)
+* XML-DTD (Gültigkeitscheck)
 * SVG (als Ausgabeformat)
 * weitere Techniken nach Bedarf und Kenntnis
 ***
