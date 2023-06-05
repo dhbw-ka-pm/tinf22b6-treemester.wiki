@@ -7,3 +7,8 @@
 
 ### GUI
 * React
+
+### XML and XSLT
+* XMLSpy (Editor)
+* Oxygen XML Editor (Editor)
+* Stylus Studio (Editor)
