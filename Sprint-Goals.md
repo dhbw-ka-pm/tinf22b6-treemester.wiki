@@ -4,7 +4,7 @@
 
 ## Sprint Goals - 05.09.23
 
-## Erkenntnisse Sprint Goal 05.09.23
+## Erkenntnisse - Sprint Goals (05.09.23)
 
 ***
 
@@ -21,7 +21,7 @@
 * Einigung auf Hauptprogrammiersprachen
 * Subgruppenbildung
 
-## Erkenntnisse Sprint Goal 14.06.23
+## Erkenntnisse - Sprint Goals (14.06.23)
 
 
 
