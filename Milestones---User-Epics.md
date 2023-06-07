@@ -1,5 +1,5 @@
 ## Aussehen von User Epics
-Als Studentin möchte Mia [Funktion(en)], weil [Gründe].
+[Persona] möchte [Funktion(en)], weil [Gründe].
 Dabei sollen diese Akzeptanzkriterien erfüllt sein:
 
 * AK1 ("-" für Listenitems) 
