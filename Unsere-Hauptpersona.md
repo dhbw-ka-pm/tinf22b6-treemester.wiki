@@ -6,4 +6,5 @@ besonders während Prüfungsphasen.
 * Demnach benötigt sie eine Software/Seite, die ihr Wissen strukturiert, organisiert, Übersichtlichkeit
 ermöglicht und ihr ein sicheres Gefühl vermittelt.
  
-![Mia](https://github.com/dhbw-ka-pm/tinf22b6-treemester/assets/106541016/35e8e9fe-e77c-4305-8c2e-c48cbf2d1f2a)
+
+![Mia](https://github.com/dhbw-ka-pm/tinf22b6-treemester/assets/106541016/e4194888-2403-477b-8c8f-68dd3f68f4c5)
