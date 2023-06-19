@@ -4,12 +4,12 @@
 
 ## Sprint Goals - 05.09.23
 
-* Frontend:
+* Frontend (Minimum):
    * Menüleiste
    * Tabs
    * D3-Mindmaps einbauen
 
-* Backend:
+* Backend (Minimum):
    * XML-Datenvorlage
    * DTD 
 
