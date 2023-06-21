@@ -2,7 +2,7 @@
 
 ***
 
-## Sprint Goals - 05.09.23
+## Sprint Goals - 05.07.23
 
 * Frontend (Minimum):
    * Menüleiste
@@ -13,7 +13,7 @@
    * XML-Datenvorlage
    * DTD 
 
-## Erkenntnisse - Sprint Goals (05.09.23)
+## Erkenntnisse - Sprint Goals (05.07.23)
 
 ***
 
