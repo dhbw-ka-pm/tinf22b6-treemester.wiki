@@ -2,18 +2,38 @@
 
 ***
 
+## Sprint Goals - 19.07.23
+
+* Frontend:
+   * Vollständige, funktionierende Menüleiste
+   * Mindmaps und Sprintlines sollen in Tabs erfolgen, können sicherheitshalber statisch sein
+   * Editingtool mit Mindestfunktionalität (Aussehen kann variieren), der User soll also Circles anlegen (Farbe auswählen, Größe bestimmen),
+     mit Text hinterlegen und weitere, innere Circles hinzufügen können
+   * Selbe Idee müssen wir uns für Sprintlines überlegen
+* Backend (Minimum):
+   * XML für Sprintlines
+* Frage der Präentation?
+
+## Erkenntnisse - Sprint Goals (19.07.23)
+
+***
+
 ## Sprint Goals - 05.07.23
 
 * Frontend (Minimum):
-   * Menüleiste
+   * ~Menüleiste~
    * Tabs
-   * D3-Mindmaps einbauen
+   * ~D3-Mindmaps einbauen~
 
 * Backend (Minimum):
-   * XML-Datenvorlage
-   * DTD 
+   * ~XML-Datenvorlage~
+   * ~DTD~ 
 
 ## Erkenntnisse - Sprint Goals (05.07.23)
+
+* Fokus beim nächsten Spint auf das Kernprodukt, nicht neues anfangen, höchstens vervollständigen
+* Grundstruktur steht, muss nur miteinander verknüpft werden
+* Tasks konkreter definieren und assignen für bessere Koordination
 
 ***
 
