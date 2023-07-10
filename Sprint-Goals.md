@@ -12,7 +12,7 @@
    * Selbe Idee müssen wir uns für Sprintlines überlegen
 * Backend (Minimum):
    * XML für Sprintlines
-* Frage der Präentation?
+* Frage der Präsentation?
 
 ## Erkenntnisse - Sprint Goals (19.07.23)
 
