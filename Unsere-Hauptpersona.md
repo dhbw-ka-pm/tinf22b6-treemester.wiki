@@ -6,4 +6,5 @@ Um ihre Situation zu verbessern und sich auf das Wesentliche konzentrieren zu k�
 Mia ist bestrebt, ihre Lernprozesse zu optimieren und ihre Leistungsfähigkeit zu steigern. Eine strukturierte und gut organisierte Wissensbasis würde ihr helfen, ihre Lernziele effizienter zu erreichen und gleichzeitig den Stress zu verringern, der mit der Vorbereitung auf Prüfungen einhergeht.
  
 
-![Mia](https://github.com/dhbw-ka-pm/tinf22b6-treemester/assets/106541016/e4194888-2403-477b-8c8f-68dd3f68f4c5)
+
+![Mia](https://github.com/dhbw-ka-pm/tinf22b6-treemester/assets/106541016/f3a63e55-2f37-4899-a9b5-3a965caf0f9c)
